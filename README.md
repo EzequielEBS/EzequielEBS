@@ -25,13 +25,13 @@ My work sits at the intersection of **Bayesian statistics**, **biostatistics**, 
 
 **Preprint**
 
+- *Variational approximations for the normalised power prior*: Y. Oliveira, **E. Braga**, X. Chen, D. Mesquita, J. G. Ibrahim, L. M. Carvalho. [arXiv:2612.27417](https://arxiv.org/abs/2612.27417) · Code: [variational_npp](https://github.com/yure-sdo/variational_npp)
 - *From priors to performance: enhancing statistical efficiency with Bayesian dynamic borrowing* (Tutorial in Biostatistics): X. Chen\*, **E. Braga\***, J. G. Ibrahim, L. M. Carvalho\*, E. M. Alt\*. [arXiv:2609.13976](https://arxiv.org/abs/2609.13976) · Code: [hdbayes-tutorial](https://github.com/EzequielEBS/hdbayes-tutorial)
 
 **In preparation**
 
 - *Bayesian borrowing of historical information from multiple historical datasets via the power prior*: **E. Braga**, Y. Oliveira, J. G. Ibrahim, L. M. Carvalho. Code: [onpp-analysis](https://github.com/EzequielEBS/onpp-analysis)
 - *Principled Bayesian dynamic borrowing via information matching*: **E. Braga\***, Y. Oliveira\*, J. G. Ibrahim, I. Manolopoulou, L. M. Carvalho. Code: [pp_predictive](https://github.com/EzequielEBS/pp_predictive)
-- *Variational approximations for the normalised power prior*: Y. Oliveira, **E. Braga**, X. Chen, D. Mesquita, J. G. Ibrahim, L. M. Carvalho. Code: [variational_npp](https://github.com/yure-sdo/variational_npp)
 - *Evaluating the drivers of leishmaniasis in São Paulo, Brazil: a modelling study*: I. Castro, I. Pim, **E. Braga**, C. V. Santos, C. J. Struchiner, L. M. Carvalho
 - *Joga bonito, but who? Player-level skill models for Brazilian football*: I. P. Michels, **E. Braga**, M. Silva, L. M. Carvalho
 
